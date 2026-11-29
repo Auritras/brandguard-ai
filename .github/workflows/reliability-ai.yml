@@ -1,12 +1,11 @@
-# Every night: the full check with AI on the 80 test drafts, scored and saved, so the Reliability page's
-# trend line updates by itself. Needs the repository secret GROQ_API_KEY (Settings > Secrets and
+# The full check with AI on the 80 test drafts, scored and saved, so the Reliability page's trend line
+# updates. It ran nightly during judging; it now runs by hand from the Actions tab (to run it nightly
+# again, add `schedule: - cron: "30 21 * * *"`, 03:00 IST). Needs the repository secret GROQ_API_KEY (Settings > Secrets and
 # variables > Actions); without it the job says so and does nothing. Runs paced to stay inside the free AI
 # limit (about 8 minutes).
 name: Reliability with AI
 
 on:
-  schedule:
-    - cron: "30 21 * * *"   # 03:00 IST
   workflow_dispatch:
 
 permissions:

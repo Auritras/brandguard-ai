@@ -2,7 +2,7 @@
 
 Four layers, from the engine up to the whole product in a browser. Everything except the AI evaluation
 and the load test runs on every push in GitHub Actions (`.github/workflows/tests.yml`); the AI evaluation
-runs every night (`.github/workflows/reliability-ai.yml`). Run the Python commands with the backend's
+runs by hand from the Actions tab (`.github/workflows/reliability-ai.yml`; it ran nightly during judging). Run the Python commands with the backend's
 virtual environment active (`backend/.venv`, made by the setup scripts: `source .venv/bin/activate`,
 or `.venv\Scripts\activate` on Windows).
 

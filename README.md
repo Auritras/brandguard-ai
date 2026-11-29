@@ -11,8 +11,8 @@ reason and a suggested fix. People make every approval decision.
 - **API:** https://brandguard-api-qtj3.onrender.com/api/health
 - **What changed in Round 3:** [CHANGELOG.md](CHANGELOG.md) · **How it is tested:** [docs/TESTING.md](docs/TESTING.md) · **What comes next:** [ROADMAP.md](ROADMAP.md)
 
-During judging a scheduled GitHub Action keeps the free server awake day and night. If it was asleep
-anyway, the app shows "Waking the server…" and finishes the request by itself within a minute.
+The free server sleeps when nobody has used it for a while. The first visit then shows "Waking the
+server…" and finishes by itself within a minute; the sign-in page's examples work straight away.
 
 ## Try it in two minutes
 
@@ -199,8 +199,8 @@ brands people created are kept. `backend/.env` is ignored by git; never commit i
 ## Known limits
 
 - The exact checks are scored on every push. The full check with AI is not run on every push (80 AI
-  calls each time); it runs every night in CI (`reliability-ai.yml`, 03:00 IST) and commits its results,
-  so a change to the AI part is scored by the next morning, not before it is merged.
+  calls each time). It is run from CI by hand (`reliability-ai.yml`, which ran nightly during judging)
+  and commits its results.
 - Logo checks compare shape and main colour. They do not catch a logo redrawn in a different font.
 - Contrast is measured per line of text; text on a busy photo can be measured on the wrong background.
 - Rules, terms and the AI prompts are in English. Hindi and other Indian scripts are checked for terms,
