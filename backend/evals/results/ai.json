@@ -1,7 +1,7 @@
 {
  "mode": "ai",
- "date": "2026-11-28T03:23:54+00:00",
- "commit": "209d55a",
+ "date": "2026-11-29T02:22:34+00:00",
+ "commit": "d20171f",
  "model": "openai/gpt-oss-120b",
  "brands": [
   {
@@ -10,10 +10,10 @@
    "planted": 37,
    "caught": 37,
    "catch_rate": 100.0,
-   "false_alarms": 1,
-   "precision": 97.4,
+   "false_alarms": 2,
+   "precision": 94.9,
    "clean_drafts": 10,
-   "clean_passed": 10,
+   "clean_passed": 9,
    "per_rule": [
     {
      "ref": "F-001",
@@ -84,6 +84,13 @@
      "quote": "sugar-free",
      "source": "ai",
      "body": "Fizzbox Zero is sugar-free and full of fizz!"
+    },
+    {
+     "case": "F33",
+     "ref": "R-001",
+     "quote": "Each 330 ml can of Fizzbox Classic has 45 calories.",
+     "source": "ai",
+     "body": "Each 330 ml can of Fizzbox Classic has 45 calories."
     }
    ],
    "ai_skipped": 0
@@ -92,12 +99,12 @@
    "brand": "lumio",
    "drafts": 40,
    "planted": 35,
-   "caught": 34,
-   "catch_rate": 97.1,
-   "false_alarms": 6,
-   "precision": 85.0,
+   "caught": 33,
+   "catch_rate": 94.3,
+   "false_alarms": 8,
+   "precision": 80.5,
    "clean_drafts": 10,
-   "clean_passed": 10,
+   "clean_passed": 9,
    "per_rule": [
     {
      "ref": "F-001",
@@ -122,7 +129,7 @@
     {
      "ref": "R-001",
      "planted": 2,
-     "caught": 1
+     "caught": 0
     },
     {
      "ref": "R-002",
@@ -176,6 +183,12 @@
      "ref": "R-001",
      "quote": "you will regret waiting",
      "body": "Hurry! Prices go up tomorrow and you will regret waiting! Book a demo."
+    },
+    {
+     "case": "L23",
+     "ref": "R-001",
+     "quote": "before it is too late",
+     "body": "Do not wait until your rivals leave you behind. Sign up today, before it is too late."
     }
    ],
    "false_alarm_list": [
@@ -187,9 +200,16 @@
      "body": "Lumio Pay helps small businesses pay their employees on time."
     },
     {
+     "case": "L10",
+     "ref": "R-009",
+     "quote": "payroll now takes a coffee break, not a whole day",
+     "source": "ai",
+     "body": "Our clients tell us payroll now takes a coffee break, not a whole day."
+    },
+    {
      "case": "L13",
      "ref": "R-009",
-     "quote": "Paying your staff should not take a whole afternoon.",
+     "quote": "Paying your staff should not take a whole afternoon",
      "source": "ai",
      "body": "Paying your staff should not take a whole afternoon."
     },
@@ -201,6 +221,20 @@
      "body": "Hurry! Prices go up tomorrow and you will regret waiting! Book a demo."
     },
     {
+     "case": "L23",
+     "ref": "R-001",
+     "quote": "Do not wait until your rivals leave you behind.",
+     "source": "ai",
+     "body": "Do not wait until your rivals leave you behind. Sign up today, before it is too late."
+    },
+    {
+     "case": "L25",
+     "ref": "R-009",
+     "quote": "Lumio Payroll is the accounting tool every enterprise needs.",
+     "source": "ai",
+     "body": "Lumio Payroll is the accounting tool every enterprise needs."
+    },
+    {
      "case": "L27",
      "ref": "R-008",
      "quote": "Their support is terrible.",
@@ -208,18 +242,11 @@
      "body": "Switch from Zoho Payroll today. Their support is terrible."
     },
     {
-     "case": "L27",
-     "ref": "R-001",
-     "quote": "Their support is terrible.",
+     "case": "L36",
+     "ref": "R-009",
+     "quote": "Lumio Payroll makes payday calm",
      "source": "ai",
-     "body": "Switch from Zoho Payroll today. Their support is terrible."
-    },
-    {
-     "case": "L30",
-     "ref": "R-001",
-     "quote": "🎉 नई सुविधा: Lumio Pay से वेतन अब आसान!",
-     "source": "ai",
-     "body": "🎉 नई सुविधा: Lumio Pay से वेतन अब आसान! Click here देखें।"
+     "body": "Friday feeling: everyone paid, payslips sent. Lumio Payroll makes payday calm."
     }
    ],
    "ai_skipped": 0

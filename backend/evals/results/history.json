@@ -284,5 +284,27 @@
   "false_alarms": 6,
   "planted": 35,
   "caught": 34
+ },
+ {
+  "date": "2026-11-29T02:22:34+00:00",
+  "commit": "d20171f",
+  "mode": "ai",
+  "brand": "fizzbox",
+  "catch_rate": 100.0,
+  "precision": 94.9,
+  "false_alarms": 2,
+  "planted": 37,
+  "caught": 37
+ },
+ {
+  "date": "2026-11-29T02:22:34+00:00",
+  "commit": "d20171f",
+  "mode": "ai",
+  "brand": "lumio",
+  "catch_rate": 94.3,
+  "precision": 80.5,
+  "false_alarms": 8,
+  "planted": 35,
+  "caught": 33
  }
 ]
